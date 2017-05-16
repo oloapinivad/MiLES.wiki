@@ -1,5 +1,7 @@
 Welcome to the MiLES wiki!
-*test*
+
+**test**
+
 Main information on MiLES functions
 
-miles_block_fast()
+1. [[miles.block.fast|miles.block.fast]]: Function to evaluate 2D atmospheric blocking following Davini et al. (2012).
